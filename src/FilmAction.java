@@ -27,7 +27,7 @@ public class FilmAction {
 
         return film;
     }
-    private Genero listGens(){
+    public Genero listGens(){
         IO.println("Digite a opcao do genero do seu filme:");
         Genero[] generos = Genero.values();
 

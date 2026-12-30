@@ -16,6 +16,7 @@ public class Main {
             IO.println("4 - Adicionar Favoritos");
             IO.println("5 - Remover Favoritos");
             IO.println("6 - Listar Favoritos");
+            IO.println("7 - Editar Filme");
             IO.println("0 - Sair");
             IO.println("Digite sua opcao:");
             IO.print("- ");
@@ -32,6 +33,8 @@ public class Main {
                 }
                 case 5 -> fav.removerFavorites();
                 case 6 -> fav.listFavorites();
+                case 7 -> repository.editList();
+                default -> IO.println("Opcao inválida");
             }
         }
     }
